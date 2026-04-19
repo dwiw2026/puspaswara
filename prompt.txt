@@ -1,0 +1,101 @@
+Modifikasi aplikasi ini dari web sekolah menjadi website profesional untuk komunitas bernama **Puspa Swara**, yaitu komunitas yang berfokus pada dukungan dan pengembangan anak dengan gangguan pendengaran.
+
+**Deskripsi Komunitas:**
+Puspa Swara adalah komunitas yang terdiri dari orang tua, dokter, terapis, dan anak-anak dengan gangguan pendengaran. Komunitas ini mencakup anggota yang menggunakan alat bantu dengar, implan koklea, serta metode terapi lainnya. Komunitas ini digagas oleh orang tua dan dokter yang berasal dari Rumah Sakit Angkatan Laut Dr. Ramelan Surabaya. tambahkan hal lain yang relevan
+
+**Struktur Organisasi:**
+Tampilkan struktur organisasi secara jelas, meliputi:
+
+* Ketua
+* Sekretaris
+* Bendahara
+* Pembina
+* Pengurus lainnya
+
+**Fitur Website yang Harus Ada:**
+
+1. **Header Profesional**
+
+   * Logo komunitas
+   * Menu navigasi (Home, Tentang Kami, Kegiatan, Galeri, Berita, Kontak)
+   * Tampilan clean dan modern
+
+2. **Hero Section**
+
+   * Desain menarik (modern & emosional)
+   * Slider/gambar berganti (foto kegiatan komunitas)
+   * Headline inspiratif (misalnya: “Bersama Tumbuh dan Berkembang Tanpa Batas”)
+   * Call-to-action (Gabung Komunitas / Hubungi Kami)
+
+3. **Tentang Kami**
+
+   * Sejarah komunitas
+   * Visi & Misi
+   * Latar belakang berdirinya komunitas
+
+4. **Struktur Organisasi**
+
+   * Tampilan visual (card atau grid)
+   * Foto dan jabatan masing-masing pengurus
+
+5. **Kegiatan Komunitas**
+
+   * Daftar kegiatan (workshop, terapi bersama, edukasi, dll)
+   * Kalender kegiatan
+   * Dokumentasi singkat tiap kegiatan
+
+6. **Galeri**
+
+   * Foto kegiatan (grid + lightbox)
+   * Video kegiatan (embed YouTube atau video lokal)
+
+7. **Berita & Artikel**
+
+   * Informasi terbaru komunitas
+   * Edukasi tentang gangguan pendengaran
+   * Tips untuk orang tua dan anak
+
+8. **Grup Komunitas**
+
+   * Informasi Group WhatsApp
+   * Tombol “Gabung Grup WA”
+   * Penjelasan manfaat komunitas
+
+9. **Testimoni**
+
+   * Cerita dari orang tua atau anggota komunitas
+
+10. **Kontak & Lokasi**
+
+    * Alamat komunitas (RSAL Dr. Ramelan Surabaya)
+    * Google Maps embed
+    * Form kontak
+    * Email & nomor WhatsApp
+
+11. **Footer**
+
+    * Ringkasan komunitas
+    * Link cepat
+    * Sosial media
+    * Copyright
+
+**Desain & Nuansa:**
+
+* Warna: lembut, ramah anak (biru muda, hijau, pastel)
+* Tipografi: modern, mudah dibaca
+* Responsif (mobile-friendly)
+* Aksesibilitas tinggi (ramah disabilitas)
+
+**Tambahan Fitur:**
+
+* Animasi ringan (fade/slide)
+* SEO-friendly
+* Kecepatan loading optimal
+* Integrasi media sosial
+* Form pendaftaran anggota
+
+dan lain-lain 
+
+dan tambahkan hal lain yang relevan untuk website komunitas ini biar tambak elegan, bagus dan profesional.
+
+fasilitas dari aplikasi ini tetap pertahankan hal-hal yang penting untuk fleksibilatas
